@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Minecraft Background Page</title>
+<style>
+    /* Reset default margins */
+    body, html {
+        margin: 0;
+        padding: 0;
+        height: 100%;
+    }
+
+    /* Minecraft background */
+    body {
+        background-image: url('https://growagardengames.org/assets/img/eaglercraft.jpg'); /* Replace with your own Minecraft image if desired */
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        font-family: Arial, sans-serif;
+    }
+
+    /* Centered content box */
+    .box {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        background: rgba(0, 0, 0, 0.7);
+        padding: 20px 30px;
+        border-radius: 10px;
+        text-align: center;
+        color: white;
+        box-shadow: 0 0 15px rgba(0,0,0,0.5);
+    }
+
+    /* Link styling */
+    .box a {
+        display: block;
+        margin-bottom: 15px;
+        color: #00ff00;
+        font-size: 20px;
+        text-decoration: none;
+        font-weight: bold;
+    }
+    .box a:hover {
+        text-decoration: underline;
+    }
+
+    /* Button styling */
+    .box button {
+        margin: 5px;
+        padding: 10px 20px;
+        font-size: 16px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        background-color: #00aa00;
+        color: white;
+        transition: background-color 0.3s;
+    }
+    .box button:hover {
+        background-color: #008800;
+    }
+</style>
+</head>
+<body>
+
+<div class="box">
+    <!-- Link to eagler.html -->
+    <a href="eagler.html">Back</a>
+
+    <!-- Buttons to Google -->
+    <button onclick="window.location.href='https://www.curseforge.com/minecraft/texture-packs/awp-desert-eagle-overlay/files/all?page=1&pageSize=20&showAlphaFiles=hide'">AWP overlay (turns bow to gun and arrows to bullets)</button>
+    <button onclick="window.location.href='https://eaglercraft.com/play?version=modpack-ultimate-wasm#google_vignette'">Play with mods automatically downloaded</button>
+    <button onclick="window.location.href='https://www.curseforge.com/minecraft'">more mods/texture packs are coming! (not many really work for eaglercraft x_x click to search your own mods!</button>
+
+</div>
+
+</body>
+</html>
